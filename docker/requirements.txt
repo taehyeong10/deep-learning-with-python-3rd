@@ -18,7 +18,8 @@ jax[cuda12]~=0.12.1
 # 케라스
 keras>=3.15
 keras-hub>=0.33
-keras-tuner
+# 18장의 kt.BayesianOptimization은 scikit-learn이 필요하다 ([bayesian] 추가 의존성)
+keras-tuner[bayesian]
 
 # 노트북에서 사용하는 그 외 패키지
 kagglehub
@@ -28,6 +29,8 @@ pillow
 # keras.utils.plot_model이 모델 그림을 그릴 때 쓴다 (graphviz는 Dockerfile에서 apt로 설치)
 pydot
 regex
+# 7장의 keras.callbacks.TensorBoard와 %load_ext tensorboard에 필요하다
+tensorboard
 
 # 주피터
 jupyterlab
