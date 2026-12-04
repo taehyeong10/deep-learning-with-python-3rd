@@ -3,9 +3,10 @@ FROM python:3.12-slim
 # 노트북의 셸 명령(!wget, !unzip, !tar)에 필요한 도구.
 # g++는 torch.compile이 첫 호출 때 C++ 코드를 컴파일하는 데 필요하다.
 # rsync는 IDE의 원격 인터프리터가 파일을 동기화하는 데 쓴다.
+# graphviz는 keras.utils.plot_model이 모델 그림을 그리는 데 필요하다.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        ca-certificates curl git wget unzip tar g++ rsync \
+        ca-certificates curl git wget unzip tar g++ rsync graphviz \
     && rm -rf /var/lib/apt/lists/*
 
 # SSH 원격 명령은 PATH에 /usr/local/bin이 없는 채로 실행될 수 있어

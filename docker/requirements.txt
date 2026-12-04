@@ -25,6 +25,8 @@ kagglehub
 matplotlib
 numpy
 pillow
+# keras.utils.plot_model이 모델 그림을 그릴 때 쓴다 (graphviz는 Dockerfile에서 apt로 설치)
+pydot
 regex
 
 # 주피터
