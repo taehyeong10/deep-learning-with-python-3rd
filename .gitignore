@@ -1,2 +1,7 @@
 .idea/
 .env
+
+# 8장 실행 중에 작업 디렉터리에 생기는 파일
+/train/
+/dogs_vs_cats_small/
+*.keras
